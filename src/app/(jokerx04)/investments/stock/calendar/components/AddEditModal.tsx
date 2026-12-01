@@ -51,7 +51,7 @@ const AddEditModal = ({ eventData, isEditable, onAddEvent, onRemoveEvent, onUpda
             <h3 id="modal-title" className="font-semibold text-base text-default-800 dark:text-white">
               Add Event
             </h3>
-            <button type="button" className="size-5 text-default-800" aria-label="Close" data-hs-overlay="#event-modal">
+            <button suppressHydrationWarning type="button" className="size-5 text-default-800" aria-label="Close" aria-expanded="false" data-hs-overlay="#event-modal">
               <span className="sr-only">Close</span>
               <Icon icon="x" className="size-5"></Icon>
             </button>
@@ -86,7 +86,7 @@ const AddEditModal = ({ eventData, isEditable, onAddEvent, onRemoveEvent, onUpda
             </div>
 
             <div className="card-footer flex gap-2 md:justify-end">
-              <button type="reset" data-hs-overlay="#event-modal" className="btn bg-light hover:text-primary">
+              <button suppressHydrationWarning type="reset" aria-expanded="false" data-hs-overlay="#event-modal" className="btn bg-light hover:text-primary">
                 Cancel
               </button>
 

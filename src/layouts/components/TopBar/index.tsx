@@ -42,13 +42,13 @@ const TopBar = () => {
           <div className="logo-topbar">
             <Link href="/" className="logo-box">
               <div className="logo-light">
-                <Image src={logo} className="logo-lg h-6" height={22} alt="Light logo" />
-                <Image src={logoSm} className="logo-sm h-6" height={26} width={24.48} alt="Small logo" />
+                <Image src={logo} className="logo-lg h-6 w-auto" height={22} alt="Light logo" />
+                <Image src={logoSm} className="logo-sm h-6 w-auto" height={26} width={24} alt="Small logo" />
               </div>
 
               <div className="logo-dark">
-                <Image src={logoBlack} className="logo-lg h-6" height={22} alt="Dark logo" />
-                <Image src={logoBlackSm} className="logo-sm h-6" height={26} width={24.48} alt="Small logo" />
+                <Image src={logoBlack} className="logo-lg h-6 w-auto" height={22} alt="Dark logo" />
+                <Image src={logoBlackSm} className="logo-sm h-6 w-auto" height={26} width={24} alt="Small logo" />
               </div>
             </Link>
           </div>

@@ -11,19 +11,19 @@ const AppLogo = () => {
     <>
       <span className="logo logo-light">
         <span className="logo-lg">
-          <Image src={logo} height={22} alt="logo" />
+          <Image src={logo} height={22} className="w-auto" alt="logo" />
         </span>
         <span className="logo-sm">
-          <Image src={logoSm} height={26} width={24.48} alt="small logo" />
+          <Image src={logoSm} height={26} width={24} className="w-auto" alt="small logo" />
         </span>
       </span>
 
       <span className="logo logo-dark">
         <span className="logo-lg">
-          <Image src={logoBlack} height={22} alt="dark logo" />
+          <Image src={logoBlack} height={22} className="w-auto" alt="dark logo" />
         </span>
         <span className="logo-sm">
-          <Image src={logoBlackSm} height={26} width={24.48} alt="small logo" />
+          <Image src={logoBlackSm} height={26} width={24} className="w-auto" alt="small logo" />
         </span>
       </span>
     </>

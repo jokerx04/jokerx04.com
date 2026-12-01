@@ -13,8 +13,8 @@ const AppProvidersWrapper = ({ children }: { children: React.ReactNode }) => {
     if (!isAuthenticated) {
       router.replace('/auth/sign-in')
     }
+    preline.init()
   }, [])
-  preline.init()
   return <LayoutProvider>{children}</LayoutProvider>
 }
 

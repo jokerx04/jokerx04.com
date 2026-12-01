@@ -2,6 +2,60 @@ import { type MenuItemType } from '@/types'
 
 export const menuItems: MenuItemType[] = [
   {
+    icon: 'joker',
+    slug: 'jokerx04',
+    label: '야근의 요정',
+    isTitle: true,
+    children: [
+      {
+        url: 'https://blog.jokerx04.com',
+        icon: 'article',
+        slug: 'pages:jokerx04-blog',
+        badge: {
+          text: '새창',
+          className: 'bg-light text-black',
+        },
+        label: '블로그',
+        target: '_blank',
+      },
+    ],
+  },
+  {
+    icon: 'apps',
+    slug: 'webapp',
+    label: '웹 앱',
+    isTitle: true,
+    children: [
+      {
+        icon: 'sandbox',
+        slug: 'webapp-sandbox',
+        label: '샌드박스',
+        children: [
+          {
+            url: '/sandbox/stock/calendar',
+            slug: 'pages:webapp-sandbox-bookmark',
+            badge: {
+              text: '새창',
+              className: 'bg-light text-black',
+            },
+            label: '북마크',
+            target: '_blank',
+          },
+          {
+            url: 'https://history.jokerx04.com',
+            slug: 'pages:webapp-sandbox-history',
+            badge: {
+              text: '새창',
+              className: 'bg-light text-black',
+            },
+            label: '한국사 통합 연표',
+            target: '_blank',
+          },
+        ],
+      },
+    ],
+  },
+  {
     icon: 'adjustments',
     slug: 'investments',
     label: '투자',
@@ -16,51 +70,6 @@ export const menuItems: MenuItemType[] = [
             url: '/investments/stock/calendar',
             slug: 'pages:investments-stock-calendar',
             label: '경제 캘린더',
-          },
-        ],
-      },
-    ],
-  },
-  {
-    icon: 'joker',
-    slug: 'jokerx04',
-    label: '야근의 요정',
-    isTitle: true,
-    children: [
-      {
-        icon: 'world-www',
-        slug: 'jokerx04-familysite',
-        label: '패밀리 사이트',
-        children: [
-          {
-            url: 'https://blog.jokerx04.com',
-            slug: 'pages:jokerx04-familysite-blog',
-            badge: {
-              text: '새창',
-              className: 'bg-light text-black',
-            },
-            label: '블로그',
-            target: '_blank',
-          },
-	  {
-            url: 'https://history.jokerx04.com',
-            slug: 'pages:jokerx04-familysite-history',
-            badge: {
-              text: '새창',
-              className: 'bg-light text-black',
-            },
-            label: '한국사 통합 연표',
-            target: '_blank',
-          },
-	  {
-            url: 'https://bookmark.jokerx04.com',
-            slug: 'pages:jokerx04-familysite-bookmark',
-            badge: {
-              text: '새창',
-              className: 'bg-light text-black',
-            },
-            label: '북마크',
-            target: '_blank',
           },
         ],
       },
