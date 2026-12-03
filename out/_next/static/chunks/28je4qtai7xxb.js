@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,644759,a=>{"use strict";a.S([779707,0,483846,"CountUp,default"])}]);
