@@ -21,19 +21,19 @@ export const menuItems: MenuItemType[] = [
     ],
   },
   {
-    icon: 'apps',
-    slug: 'webapp',
-    label: '웹 앱',
+    icon: 'sandbox',
+    slug: 'sandbox',
+    label: '샌드박스',
     isTitle: true,
     children: [
       {
-        icon: 'sandbox',
-        slug: 'webapp-sandbox',
-        label: '샌드박스',
+        icon: 'apps',
+        slug: 'sandbox-webapp',
+        label: '웹 앱',
         children: [
           {
-            url: '/sandbox/stock/calendar',
-            slug: 'pages:webapp-sandbox-bookmark',
+            url: 'https://bookmark.jokerx04.com',
+            slug: 'pages:sandbox-webapp-bookmark',
             badge: {
               text: '새창',
               className: 'bg-light text-black',
@@ -43,12 +43,59 @@ export const menuItems: MenuItemType[] = [
           },
           {
             url: 'https://history.jokerx04.com',
-            slug: 'pages:webapp-sandbox-history',
+            slug: 'pages:sandbox-webapp-history',
             badge: {
               text: '새창',
               className: 'bg-light text-black',
             },
             label: '한국사 통합 연표',
+            target: '_blank',
+          },
+          {
+            url: 'https://howmuch.jokerx04.com',
+            slug: 'pages:sandbox-webapp-howmuch',
+            badge: {
+              text: '새창',
+              className: 'bg-light text-black',
+            },
+            label: '얼마야',
+            target: '_blank',
+          },
+          {
+            url: 'https://kitzero.jokerx04.com',
+            slug: 'pages:sandbox-webapp-kitzero',
+            badge: {
+              text: '새창',
+              className: 'bg-light text-black',
+            },
+            label: '킷제로',
+            target: '_blank',
+          },
+          {
+            url: 'https://talkondo.jokerx04.com',
+            slug: 'pages:sandbox-webapp-talkondo',
+            badge: {
+              text: '새창',
+              className: 'bg-light text-black',
+            },
+            label: '문자온도',
+            target: '_blank',
+          },
+        ],
+      },
+      {
+        icon: 'device-mobile',
+        slug: 'sandbox-mobileapp',
+        label: '모바일 앱',
+        children: [
+          {
+            url: 'https://talkondo.jokerx04.com',
+            slug: 'pages:sandbox-mobileapp-talkondo',
+            badge: {
+              text: '새창',
+              className: 'bg-light text-black',
+            },
+            label: '문자온도',
             target: '_blank',
           },
         ],
